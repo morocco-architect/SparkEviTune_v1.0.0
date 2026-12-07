@@ -1,13 +1,13 @@
-> **SoftwareX reviewer-correction branch — UNRELEASED.** This checkout is a local revision candidate, not the historical public `v1.0.0` release. Do not claim that the existing public tag contains M2/M3/API fixes. No public revised release or DOI has been established. No git push, tag, scientific workload, or Lot C execution is authorized by this document.
+> **Published release: SparkEviTune v1.0.1 (2026-11-16).** Release commit: `65c207197cd75ad095a40555f697e06920bafb24`. Historical v1.0.0 remains unchanged. Round 2 documentation and supplementary tests are maintained separately and are not part of the original v1.0.1 tag.
 # SparkEviTune
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-**SparkEviTune v1.0.0** is an evidence-aware Apache Spark configuration advisor built around Spark event logs. It combines a deterministic rules baseline with optional historical ML models, constrained Bayesian search, deterministic validation, grounded explanation, and a human-controlled feedback loop.
+**SparkEviTune v1.0.1** is an evidence-aware Apache Spark configuration advisor built around Spark event logs. It combines a deterministic rules baseline with optional historical ML models, constrained Bayesian search, deterministic validation, grounded explanation, and a human-controlled feedback loop.
 
 The SoftwareX candidate deliberately separates **observation** from **action**. Java serialization, task-duration skew, or spill can remain visible diagnostic evidence without automatically becoming a tuning recommendation.
 
-## SoftwareX candidate status
+## SoftwareX v1.0.1 scope
 
 - Spark 3.5.7 effective defaults are reconstructed when event logs omit them.
 - shuffle partition sizing uses the maximum successful-stage producer-side shuffle write, not cumulative read+write traffic;

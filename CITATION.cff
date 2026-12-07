@@ -1,6 +1,6 @@
-# Citation metadata for the SparkEviTune v1.0.1 release candidate.
+# Citation metadata for the SparkEviTune v1.0.1 published release.
 # Historical v1.0.0 remains unchanged.
-# The revised release is not yet published; DOI and release date are pending.
+# GitHub release published on 2026-11-16.
 cff-version: 1.2.0
 message: "If you use SparkEviTune, please cite the software version actually used and the associated publication, if applicable."
 title: "SparkEviTune"
@@ -16,4 +16,5 @@ authors:
   - family-names: Hanine
     given-names: Mohamed
 repository-code: "https://github.com/morocco-architect/SparkEviTune_v1.0.0"
-# Add date-released and doi only after publication and archival.
+date-released: 2026-11-16
+doi: 10.5281/zenodo.24293565

@@ -1,9 +1,10 @@
-# SparkEviTune v1.0.1 — SoftwareX corrective release candidate
+# SparkEviTune v1.0.1 - Published corrective release
 
-**Status:** Prepared, not yet published
+**Status:** Published on 2026-11-16
 **Preparation date:** 2026-11-16
 **Source branch:** `softwarex-major-revision-from-main`
-**Verified source commit:** `7ed7565dbf972d75ced26189026afdfd443f72e3`
+**Preparation commit:** `7ed7565dbf972d75ced26189026afdfd443f72e3`
+**Published release commit:** `65c207197cd75ad095a40555f697e06920bafb24`
 
 ## Software improvements
 
@@ -30,9 +31,9 @@
 ## Release integrity
 
 - The historical `v1.0.0` release and tag remain unchanged.
-- `v1.0.1` is a corrective release candidate, not a new experimental benchmark.
-- No revised DOI or public release is claimed.
-- Public publication remains subject to explicit approval and resolution or documented acceptance of applicable release restrictions.
+- `v1.0.1` is a published corrective software release, not a new experimental benchmark.
+- GitHub release v1.0.1 and version-specific Zenodo DOI 10.5281/zenodo.24293565 were published on 2026-11-16.
+- The historical qualification and release restrictions are preserved below; their earlier decisions must not be interpreted as the current publication status.
 
 ---
 
