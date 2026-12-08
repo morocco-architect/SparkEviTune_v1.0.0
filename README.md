@@ -12,7 +12,7 @@ The SoftwareX candidate deliberately separates **observation** from **action**. 
 - **Published release:** [SparkEviTune v1.0.1](https://github.com/morocco-architect/SparkEviTune_v1.0.0/releases/tag/v1.0.1), published on 2026-11-16.
 - **Version-specific DOI:** [10.5281/zenodo.24293565](https://doi.org/10.5281/zenodo.24293565).
 - **Citation metadata:** [`CITATION.cff`](CITATION.cff) on this branch records the publication details. The immutable `v1.0.1` tag retains historical prepublication citation text and has **not** been rewritten.
-- **Round 2 evidence:** [Original Learning01 recovery report](docs/ROUND2_LEARNING01_RECOVERY.md) and [supplementary local experiments](reproducibility/learning01-r2/README.md). The Round 2 branch is not a new software release and has no separate DOI.
+- **Round 2 evidence:** [Original Learning01 recovery report](docs/ROUND2_LEARNING01_RECOVERY.md), [historical Table 3 statistical provenance](docs/ROUND2_TABLE3_STATISTICAL_PROVENANCE.md), and [supplementary local experiments](reproducibility/learning01-r2/README.md). The Round 2 branch is not a new software release and has no separate DOI.
 - **Availability limitation:** 360 original Learning01 runs were located and audited locally; their primary raw files have **not** been published in this repository. The public read-only audit requires access to the author's local corpus.
 
 ## SoftwareX v1.0.1 scope
