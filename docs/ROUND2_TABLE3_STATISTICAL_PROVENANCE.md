@@ -1,4 +1,4 @@
-# Round 2 — Historical Table 3 statistical provenance and unresolved limitations
+# Historical benchmark statistical consistency and unresolved provenance
 
 **Scope:** This document concerns the historical SparkEviTune SoftwareX repeated-run benchmark represented by `artifacts/softwarex_evidence/rules_evaluation_summary.csv` and `artifacts/softwarex_evidence/scenario_coverage.csv`. It is **not** a recalculation of the original Learning01 study or the separate Learning01-R2 experiments.
 
@@ -17,7 +17,7 @@ The historical `p10_kryo_ablation` row also lists `sd_duration_s=0.0`; its prove
 
 ## Source and Git-history checks
 
-- Both CSV files contain their conflicting summary values in initial Git commit `9bd96638b22e73c4eb0efa35189b954d5cb66d78` (August 15, 2026). The historical CSVs are retained unchanged; the inconsistency was not introduced by Round 2.
+- Both CSV files contain their conflicting summary values in initial Git commit `9bd96638b22e73c4eb0efa35189b954d5cb66d78` (August 15, 2026). The historical CSVs are retained unchanged; the inconsistency predates the subsequent development-branch audits.
 - The original publication run identifiers and per-run duration measurements for these particular six-run summaries have **not** been found in the examined archive at `C:\SparkEviTune_review_2`. Searches covering candidate benchmark run listings, SQLite stores, CSV/JSON evidence strings, and publication benchmark directories did not recover a source-to-summary mapping.
 - `scripts/summarize_real_benchmark.py` calculates a sample standard deviation (`numpy.std(..., ddof=1)` when multiple metric values are present), but produces a generic `benchmark_summary.csv`. We found no provenance proof that it generated either of the two conflicting historical summary files. `scripts/build_publication_history.py` imports event-log-backed runs but does not directly compute the published Table 3 statistical cells.
 - The recovered original Learning01 270 training + 90 comparative run directories, including their 1,080 verified primary-file SHA-256 matches, belong to a **distinct experimental campaign** and do not resolve this Table 3 inconsistency. See [`ROUND2_LEARNING01_RECOVERY.md`](ROUND2_LEARNING01_RECOVERY.md).
@@ -26,6 +26,6 @@ The historical `p10_kryo_ablation` row also lists `sd_duration_s=0.0`; its prove
 
 1. Treat 9.0665 s, 0.0 s, and 0.281559 s as **historically reported** values rather than independently reconstructed statistics.
 2. Do **not** silently substitute 0.281559 s for 0.0 s, invent six run durations, or claim that any associated confidence intervals and p-values have been recomputed from the primary data.
-3. The correct standard deviation remains **unresolved**; any revised Table 3 manuscript treatment should flag the disputed cell(s) as not independently verifiable, ideally in a table note or limitation paragraph. Preserve the published historical CSV files for auditability.
+3. The correct standard deviation remains **unresolved**; any reuse of the disputed cells should disclose that their variability estimates are not independently verifiable. Preserve the published historical CSV files for auditability.
 4. Do not infer that matching counts and means guarantee identical run populations, nor that a displayed 0.0 represents true deterministic execution.
 5. Any future correction to numerical cells must cite newly recovered immutable per-run evidence, a transparent grouping rule, a documented standard-deviation convention (`ddof`), and a reproducible computation. Until then, the discrepancy must remain explicitly qualified.

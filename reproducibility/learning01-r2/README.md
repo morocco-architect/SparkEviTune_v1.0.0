@@ -1,7 +1,7 @@
 # SparkEviTune — Learning01-R2 supplementary evidence
 
 This directory contains supplementary evidence from local Spark
-experiments conducted for the SparkEviTune Round 2 revision.
+experiments evaluating SparkEviTune configuration recommendations.
 
 ## Archived evidence
 

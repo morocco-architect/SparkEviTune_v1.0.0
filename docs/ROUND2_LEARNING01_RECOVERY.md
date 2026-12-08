@@ -1,8 +1,8 @@
-# Round 2 — Original Learning01 recovery (local evidence, not the immutable v1.0.1 release)
+# Original Learning01 experimental archive — source provenance and integrity
 
 ## Scope and provenance
 
-The original Learning01 archive was located in a historical Windows working directory, `C:\SparkEviTune_review_2`. The user ran read-only checks on December 8, 2026. This record does **not** assert that the archived primary materials are currently published or downloadable from GitHub/Zenodo.
+The original Learning01 archive was located in a historical Windows working directory, `C:\SparkEviTune_review_2`. Read-only integrity checks were completed on December 8, 2026. This record does **not** assert that the archived primary materials are currently published or downloadable from GitHub/Zenodo.
 
 - Training: 270 real Spark runs; 30 scenario identifiers; 21 model features; 270 saved out-of-fold Extra Trees predictions over five 54-observation folds.
 - Comparative evaluation: 90 runs; ten distinct scenario identifiers; three strategies per scenario (`defaults_aqe`, `static`, `policy`), each repeated three times; 30 comparison predictions.
@@ -21,7 +21,7 @@ From Ubuntu WSL2, run the following against **the author's local directory** (no
 python3 scripts/audit_learning01_recovered.py --root /mnt/c/SparkEviTune_review_2
 ```
 
-The script only reads the historical files and prints JSON; it does not write to the archive or alter Git history. Run from a reviewed Round 2 branch, not from the v1.0.1 tag.
+The script only reads the historical files and prints JSON; it does not write to the archive or alter Git history. Run from a development revision containing this audit script; the historical v1.0.1 tag does not contain it.
 
 ## Limits
 

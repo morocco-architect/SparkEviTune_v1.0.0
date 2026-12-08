@@ -1,6 +1,6 @@
 # SparkEviTune RQ1-RQ5 quantitative pilot
 
-This report uses **eight historical real Spark runs** recovered from preserved notebook outputs. It is not the repeated multi-cluster benchmark required for submission.
+This report uses **eight historical real Spark runs** recovered from preserved notebook outputs. It is not evidence of robustness across distributed Spark clusters.
 
 ## RQ1 — Runtime prediction
 
@@ -24,6 +24,6 @@ Leave-one-workload-out MAE **22.88 s**, MAPE **32.8%**, R² **0.338**. One clust
 
 Generated candidates: **1100**; unsafe detection **100.0%**; unsafe accepted **0**; false rejection **0.0%**. This is a deterministic generated-candidate study, not a deployed-cluster safety proof.
 
-## Submission decision
+## Empirical limitations
 
-The implementation is executable and the historical pilot is quantified, but the real ≥5-repetition, multi-cluster experiment remains mandatory before presenting RQ1–RQ4 as validated findings.
+The implementation is executable and the historical pilot is quantified, but replicated multi-cluster experiments are needed before RQ1–RQ4 can support generalizable performance claims.

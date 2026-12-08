@@ -1,21 +1,21 @@
-> **Published release: SparkEviTune v1.0.1 (2026-11-16).** Release commit: `65c207197cd75ad095a40555f697e06920bafb24`. Historical v1.0.0 remains unchanged. Round 2 documentation and supplementary tests are maintained separately and are not part of the original v1.0.1 tag.
+> **Published release: SparkEviTune v1.0.1 (2026-11-16).** Release commit: `65c207197cd75ad095a40555f697e06920bafb24`. Historical v1.0.0 remains unchanged. Subsequent experimental audits and additional regression tests are maintained on this development branch and are not part of the immutable v1.0.1 tag.
 # SparkEviTune
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 **SparkEviTune v1.0.1** is an evidence-aware Apache Spark configuration advisor built around Spark event logs. It combines a deterministic rules baseline with optional historical ML models, constrained Bayesian search, deterministic validation, grounded explanation, and a human-controlled feedback loop.
 
-The SoftwareX candidate deliberately separates **observation** from **action**. Java serialization, task-duration skew, or spill can remain visible diagnostic evidence without automatically becoming a tuning recommendation.
+The software deliberately separates **observation** from **action**. Java serialization, task-duration skew, or spill can remain visible diagnostic evidence without automatically becoming a tuning recommendation.
 
 ## Release and citation
 
 - **Published release:** [SparkEviTune v1.0.1](https://github.com/morocco-architect/SparkEviTune_v1.0.0/releases/tag/v1.0.1), published on 2026-11-16.
 - **Version-specific DOI:** [10.5281/zenodo.24293565](https://doi.org/10.5281/zenodo.24293565).
 - **Citation metadata:** [`CITATION.cff`](CITATION.cff) on this branch records the publication details. The immutable `v1.0.1` tag retains historical prepublication citation text and has **not** been rewritten.
-- **Round 2 evidence:** [Original Learning01 recovery report](docs/ROUND2_LEARNING01_RECOVERY.md), [historical Table 3 statistical provenance](docs/ROUND2_TABLE3_STATISTICAL_PROVENANCE.md), and [supplementary local experiments](reproducibility/learning01-r2/README.md). The Round 2 branch is not a new software release and has no separate DOI.
+- **Additional experimental evidence:** [Original Learning01 recovery report](docs/ROUND2_LEARNING01_RECOVERY.md), [historical Table 3 statistical provenance](docs/ROUND2_TABLE3_STATISTICAL_PROVENANCE.md), and [supplementary local experiments](reproducibility/learning01-r2/README.md). This development branch is not a new software release and has no separate DOI.
 - **Availability limitation:** 360 original Learning01 runs were located and audited locally; their primary raw files have **not** been published in this repository. The public read-only audit requires access to the author's local corpus.
 
-## SoftwareX v1.0.1 scope
+## Software capabilities and scope
 
 - Spark 3.5.7 effective defaults are reconstructed when event logs omit them.
 - shuffle partition sizing uses the maximum successful-stage producer-side shuffle write, not cumulative read+write traffic;
@@ -29,7 +29,7 @@ The SoftwareX candidate deliberately separates **observation** from **action**. 
 - ML training excludes held-out rows and requires a minimum number of **distinct scenarios**, not merely repeated rows;
 - no configuration is auto-applied.
 
-The current package test suite contains **61 passing tests under Python 3.12**. See `TEST_REPORT.md` and `docs/softwarex_evaluation.md`.
+The historical v1.0.1 qualification recorded **61 passing tests under Python 3.12**; additional development-branch tests are documented separately. See `TEST_REPORT.md` and `docs/softwarex_evaluation.md`.
 
 ## Architecture
 
@@ -117,7 +117,7 @@ SPARKEVITUNE_MIN_TRAINING_RUNS=20
 SPARKEVITUNE_MIN_TRAINING_SCENARIOS=20
 ```
 
-The current SoftwareX evidence has 81 clean real runs but only 16 distinct scenarios, so the publication trainer intentionally abstains. The historical v1.0.0 publication corpus does not substantiate predictive ML accuracy, cost prediction, or OOM-risk calibration; the separate Learning01 evaluation also showed limited predictive generalization.
+The historical publication benchmark has 81 clean real runs but only 16 distinct scenarios, so the publication trainer intentionally abstains. The historical v1.0.0 publication corpus does not substantiate predictive ML accuracy, cost prediction, or OOM-risk calibration; the separate Learning01 evaluation also showed limited predictive generalization.
 
 ## Core modules
 
@@ -155,13 +155,13 @@ The API exposes health, analysis, report retrieval, model training/status, feedb
 
 ## Reproducibility
 
-Use the exact tagged source archive, preserve raw event logs outside the compact source distribution, and archive generated reports/checksums with any submission. The final paper source is distributed separately as an Overleaf-ready archive.
+Use the exact tagged source archive, preserve raw event logs outside the compact source distribution, and archive generated reports/checksums with each reproducible evaluation. The primary Learning01 run corpus is not included in this repository; see its provenance report.
 
 ## Official repository
 
 https://github.com/morocco-architect/SparkEviTune_v1.0.0
 
-**Future releases after v1.0.1:** preserve the existing public `v1.0.0` and `v1.0.1` tags. After final technical and manuscript qualification and explicit approval, select a new version identifier, publish the exact qualified revision, and archive that same source. Do not attribute Round 2 modifications to the immutable v1.0.1 release.
+**Future releases after v1.0.1:** preserve the existing public `v1.0.0` and `v1.0.1` tags. For a subsequent software release, qualify an exact source revision, assign a new version and archive that same source. Do not attribute later development-branch changes to the immutable v1.0.1 release.
 
 ## License
 
@@ -169,4 +169,4 @@ MIT. See `LICENSE`.
 
 ## Citation
 
-For SparkEviTune **v1.0.1**, cite [DOI: 10.5281/zenodo.24293565](https://doi.org/10.5281/zenodo.24293565) and the [version-specific GitHub release](https://github.com/morocco-architect/SparkEviTune_v1.0.0/releases/tag/v1.0.1). See [`CITATION.cff`](CITATION.cff) for machine-readable metadata. Cite the exact source revision used; this Round 2 branch has not been assigned a new DOI.
+For SparkEviTune **v1.0.1**, cite [DOI: 10.5281/zenodo.24293565](https://doi.org/10.5281/zenodo.24293565) and the [version-specific GitHub release](https://github.com/morocco-architect/SparkEviTune_v1.0.0/releases/tag/v1.0.1). See [`CITATION.cff`](CITATION.cff) for machine-readable metadata. Cite the exact source revision used; this development branch has not been assigned a new DOI.

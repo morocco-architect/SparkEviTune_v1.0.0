@@ -1,13 +1,14 @@
-"""Targeted Round 2 checks, supplemental to the historical v1.0.1 tests.
+"""Supplemental configuration safety and model-eligibility regression tests.
 
 No Spark workload is executed. Tests use a local copy of the release source.
 """
 import pandas as pd
-from sparkevitune.models import ClusterProfile, Prediction
-from sparkevitune.validator import ConstraintValidator
-from sparkevitune.utils import parse_memory_gb
-from sparkevitune.optimizer import BayesianConfigOptimizer
+
 from sparkevitune.ml import ModelTrainer
+from sparkevitune.models import ClusterProfile, Prediction
+from sparkevitune.optimizer import BayesianConfigOptimizer
+from sparkevitune.utils import parse_memory_gb
+from sparkevitune.validator import ConstraintValidator
 
 
 def test_r2_rejects_21_gib_executor_request_on_8_gib_worker():

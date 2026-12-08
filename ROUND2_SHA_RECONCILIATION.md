@@ -1,11 +1,11 @@
-# SparkEviTune Round 2 — SHA-256 reconciliation report
+# SparkEviTune — historical source SHA-256 reconciliation
 
 ## Reference and method
 
 - Published release: `v1.0.1` at `65c207197cd75ad095a40555f697e06920bafb24`.
 - Input: `ROUND2_SHA_AUDIT/ROUND2_SHA_AUDIT_ALL.csv`, generated from the historical manifest entries.
 - Each SHA-256 is calculated from raw Git file contents (`git show <commit>:<path>`), not CRLF-normalized Windows working-tree files.
-- Historical manifest files are preserved unchanged. This report is supplemental and does not validate historical Spark measurements.
+- Historical manifest files are preserved unchanged. This is a source-integrity audit, not a validation of historical Spark measurements.
 
 ## Comparison to published release
 
@@ -43,10 +43,10 @@
 
 ## Qualification and remaining limitations
 
-- On the user-provided Windows Python 3.14.0 run: 68/68 pytest tests passed, comprising the original 61 plus seven added Round 2 tests; six nonfatal warnings were reported.
+- On the user-provided Windows Python 3.14.0 run: 68/68 pytest tests passed, comprising the original 61 plus seven supplemental regression tests; six nonfatal warnings were reported.
 - Those checks are software behavior tests, not new multi-worker Spark experiments or evidence of universal predictive performance.
 - **Status at the time of the original source-SHA reconciliation:** the primary Learning01 90-run corpus had not then been located. This historical statement is superseded by the subsequent December 8, 2026 primary-data recovery documented below. The table of source-manifest mismatches above remains a separate audit.
-- This report documents the original release separately from the Round 2 corrective branch; after the corrections are committed, generate and verify a new snapshot-specific manifest.
+- The historical release and the development branch are separate snapshots. A snapshot-specific source manifest should be generated for each updated source tree.
 
 
 ## Subsequent original Learning01 recovery (2026-12-08)
