@@ -1,0 +1,28 @@
+# Round 2 — Original Learning01 recovery (local evidence, not the immutable v1.0.1 release)
+
+## Scope and provenance
+
+The original Learning01 archive was located in a historical Windows working directory, `C:\SparkEviTune_review_2`. The user ran read-only checks on December 8, 2026. This record does **not** assert that the archived primary materials are currently published or downloadable from GitHub/Zenodo.
+
+- Training: 270 real Spark runs; 30 scenario identifiers; 21 model features; 270 saved out-of-fold Extra Trees predictions over five 54-observation folds.
+- Comparative evaluation: 90 runs; ten distinct scenario identifiers; three strategies per scenario (`defaults_aqe`, `static`, `policy`), each repeated three times; 30 comparison predictions.
+- The scenario identifiers in the training and comparative archives did not overlap. This check alone does not establish independence of workload families or exclusion of feature leakage.
+- Historical ingestion reports mark 270/270 training and 90/90 comparative runs VERIFIED. A newly executed read-only SHA-256 check of each run's `command.json`, `metrics.json`, and Spark event log yielded 1,080/1,080 matches, zero missing files, zero mismatches.
+- The decision manifest has SHA-256 `d676b1b2ad142886683b119fb8f974a1b7a5141e3fbfa09028c143ec87fc2bc0`; the same digest is recorded in the comparative `completion.json`. Ten individual scenario decisions contain four ACT and six ABSTAIN; ACT choices were policy (two Heavy Shuffle) and static (two SQL Joins).
+- Out-of-fold Extra Trees prediction error recomputed from the 270 archived rows: MAE 1.400708219 s, RMSE 2.763463641 s, R² 0.811681412.
+- Comparison predicted-versus-measured cell means recomputed from 30 saved predictions and 90 measured durations: MAE 8.963650250 s, RMSE 11.987759401 s, R² -0.062122231; signed mean error -6.534262 s; 20 underpredictions and ten overpredictions.
+- ACT savings relative to `defaults_aqe` in seconds: +8.8580, +33.5060, -3.7207, +2.7593, where positive means less runtime. This is descriptive evidence, not proof of statistical superiority.
+
+## Reproduction without modifying inputs
+
+From Ubuntu WSL2, run the following against **the author's local directory** (not a freshly cloned public repository):
+
+```bash
+python3 scripts/audit_learning01_recovered.py --root /mnt/c/SparkEviTune_review_2
+```
+
+The script only reads the historical files and prints JSON; it does not write to the archive or alter Git history. Run from a reviewed Round 2 branch, not from the v1.0.1 tag.
+
+## Limits
+
+The integrity matches reference local historical audit manifests; they do not establish trusted timestamps, prospective freezing of decisions, independent infrastructure or absence of data leakage. The previously reported counts of 342 successful Spark jobs and 1,128 property matches have not been freshly recomputed in this script. Historical Table 3 is from a **different publication benchmark** and the `p10_java` standard-deviation discrepancy remains unresolved. The 8-run RQ1–RQ5 pilot and new 144-run Learning01-R2 campaign are separate experiments. Release of primary files requires an explicit privacy/size/licensing review and a verifiable public URL. Never rewrite the v1.0.1 tag.
