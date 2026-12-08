@@ -26,3 +26,28 @@ The script only reads the historical files and prints JSON; it does not write to
 ## Limits
 
 The integrity matches reference local historical audit manifests; they do not establish trusted timestamps, prospective freezing of decisions, independent infrastructure or absence of data leakage. The previously reported counts of 342 successful Spark jobs and 1,128 property matches have not been freshly recomputed in this script. Historical Table 3 is from a **different publication benchmark** and the `p10_java` standard-deviation discrepancy remains unresolved. The 8-run RQ1–RQ5 pilot and new 144-run Learning01-R2 campaign are separate experiments. Release of primary files requires an explicit privacy/size/licensing review and a verifiable public URL. Never rewrite the v1.0.1 tag.
+
+## Comparative decision and execution-plan consistency
+
+A separate read-only consistency audit compares the original archived
+`scenario_decisions.csv`, `decision_manifest.json`, `campaign_frozen.json`,
+`completion.json`, `execution_plan.csv`, and `evaluation_runs.csv`. The
+manifest references match both the campaign freeze record and the completion
+record; the archived decision CSV hash, model hash, protocol hash, and four
+additional manifest-linked artifacts are consistent with their recorded
+references. All **90/90** planned runs match the corresponding recorded
+result entries across shared plan fields, and every entry agrees with the
+recorded scenario-level selection (**4 ACT**, **6 ABSTAIN**; **0** mismatches).
+
+Run the audit against the separately held original archive:
+
+```bash
+python3 scripts/audit_learning01_plan_consistency.py --root /mnt/c/SparkEviTune_review_2
+```
+
+The result establishes **internal consistency of archived records** only.
+Declared pre-comparative freeze metadata and local timestamps do not
+independently prove that the recorded decisions preceded the first comparison
+run. No external timestamp attestation or causal treatment effect is
+asserted. A fresh GitHub clone does not include the primary archive needed
+to rerun this full audit.

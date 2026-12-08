@@ -1,7 +1,8 @@
-# SparkEviTune development-branch source inventory (SHA-256)
-# Prepared on base commit: 409244102ae1e8fef615b669233cbd8f5e7c3aa7
-# File hashes use Git blob bytes for unchanged files and exact proposed bytes for changed files.
-# The manifest excludes itself; historical release manifests are preserved as files.
+# SparkEviTune development-source SHA-256 manifest
+# Base Git commit: 085e6a32385fa63bc7d1f9b077b5ed964b3e39d7
+# Content snapshot: includes the two prepared Learning01 audit additions
+# SHA-256 of exact future Git blobs; the manifest excludes itself.
+# Historical manifests are retained as entries, without modification.
 90e94f161460d3aa9a2ed1cc21b03bffd0d13d8d98232fd8a8afa16a633339a2  ./.dockerignore
 a071211f2f7bc30cb034dc0693196cc2850541c3e4aa6b0ca9a9c5be1a0c827a  ./.env.example
 bd10e200b958c9d6157a4834ae602543a524af0ed302d8a5434e6d5ba59d54e8  ./.github/workflows/ci.yml
@@ -42,7 +43,7 @@ b46a70ba9caf5046a84ad8f5a5783f8cbcab4a40c115af0558769e178ebbafc3  ./benchmarks/r
 363fff598dc4f3e9992071cef7ce74033eadafea4ff9d7a98c8f86c30f9a8ddd  ./dashboard/app.py
 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  ./data/.gitkeep
 02c33426a30fd5664c0dc06a35ecdccfde60eb5e5383b35ed61fe086e8713d17  ./docker-compose.yml
-a32274e913575bf14559d9674ffc6aa4fe6beb9efcd1b6b568a38954594b60b4  ./docs/ROUND2_LEARNING01_RECOVERY.md
+396873df821586dda4045c3dae70815e6c38c59fb605eee330e04e2dd461620e  ./docs/ROUND2_LEARNING01_RECOVERY.md
 1205a04d9c906d8ff5c4e9a111df2f3a3a0188c2ac2f814f17d4c44c70847bd3  ./docs/ROUND2_TABLE3_STATISTICAL_PROVENANCE.md
 bfb925c456a3a5046159050734521200b450810cbcc3aad5554a04764374a152  ./docs/algorithm.md
 d5dfb549fa2c634a6115e09d3a5afc5b5981d737a4747853875fe61854d8d6fc  ./docs/architecture.md
@@ -67,6 +68,7 @@ e82cc727a57ba7d523c6b5d7bf2691ee46d01616e9df55d0d6a2b38b58034fd7  ./requirements
 728ef425fcdcbd98d9b335744695056489a8148f3c3ce7c948cd7b7057f19941  ./requirements-dev.txt
 d61536d8e2c802971f87fa2001a865416e46407884ac43d2601748af95986d81  ./requirements.txt
 f09f79abfbc826ae298c151cd0efaf8b56b9354c40615aa5eb4cf916a8ba46e7  ./scripts/analyze_log.py
+d95be7994cd25d6c5e0a711ddd5cbb16c74a2b681c6e4e342797dfadbe3d13b2  ./scripts/audit_learning01_plan_consistency.py
 1b61744049fdbc91ee37cc4ceee2eaf175e77378b8324a923099681adb0c2204  ./scripts/audit_learning01_recovered.py
 067f288ee19e5ba3fa8b0d7a66c6d8413a6cec7dc572a3cdc2309cee153dbe94  ./scripts/build_corpus_from_benchmark.py
 98f9f6d423d4d2b522358f1ab5470a22a6e489250edcfbdb9cb18fd7c0d0591c  ./scripts/build_publication_history.py
