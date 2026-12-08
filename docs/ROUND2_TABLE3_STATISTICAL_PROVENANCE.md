@@ -29,7 +29,3 @@ The historical `p10_kryo_ablation` row also lists `sd_duration_s=0.0`; its prove
 3. The correct standard deviation remains **unresolved**; any revised Table 3 manuscript treatment should flag the disputed cell(s) as not independently verifiable, ideally in a table note or limitation paragraph. Preserve the published historical CSV files for auditability.
 4. Do not infer that matching counts and means guarantee identical run populations, nor that a displayed 0.0 represents true deterministic execution.
 5. Any future correction to numerical cells must cite newly recovered immutable per-run evidence, a transparent grouping rule, a documented standard-deviation convention (`ddof`), and a reproducible computation. Until then, the discrepancy must remain explicitly qualified.
-
-
-
-**Editorial status:** This GitHub note documents the discrepancy. It does not, by itself, establish that the SoftwareX manuscript or response letter has already been revised. Exact manuscript section, page and line citations must be supplied only after checking the final compiled revision.
