@@ -45,5 +45,12 @@
 
 - On the user-provided Windows Python 3.14.0 run: 68/68 pytest tests passed, comprising the original 61 plus seven added Round 2 tests; six nonfatal warnings were reported.
 - Those checks are software behavior tests, not new multi-worker Spark experiments or evidence of universal predictive performance.
-- The complete primary Learning01 90-run logs and per-run dataset have not been independently recovered in this audit; published summaries cannot substitute for those raw artifacts.
+- **Status at the time of the original source-SHA reconciliation:** the primary Learning01 90-run corpus had not then been located. This historical statement is superseded by the subsequent December 8, 2026 primary-data recovery documented below. The table of source-manifest mismatches above remains a separate audit.
 - This report documents the original release separately from the Round 2 corrective branch; after the corrections are committed, generate and verify a new snapshot-specific manifest.
+
+
+## Subsequent original Learning01 recovery (2026-12-08)
+
+The author subsequently located the primary Learning01 experiment directories in a historical local Windows workspace. The read-only recovery audit covered **270 training runs** and **90 comparative runs**. Checking `command.json`, `metrics.json`, and Spark event logs against their historical SHA-256 audit entries yielded **1,080/1,080** matching primary files (zero missing, zero mismatched). Error recomputed from the archived 270 out-of-fold predictions was **MAE 1.400708219 s**; the 30 comparison predictions against means from 90 measured runs yielded **MAE 8.963650250 s**. The recorded comparative choices were **4 ACT and 6 ABSTAIN**.
+
+See [`docs/ROUND2_LEARNING01_RECOVERY.md`](docs/ROUND2_LEARNING01_RECOVERY.md) and [`scripts/audit_learning01_recovered.py`](scripts/audit_learning01_recovered.py) for the detailed scope, limitations and local reproduction command. **The complete 360-run primary corpus is not part of this public repository**, so the full byte-level verification cannot be independently repeated from a fresh GitHub clone alone. This historical audit does not authenticate prospective decision timestamps, establish infrastructure independence, or resolve Table 3, which concerns a distinct evaluation dataset. The immutable `v1.0.1` tag is unchanged.

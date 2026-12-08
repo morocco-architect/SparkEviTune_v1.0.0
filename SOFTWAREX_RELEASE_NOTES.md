@@ -6,6 +6,10 @@
 **Preparation commit:** `7ed7565dbf972d75ced26189026afdfd443f72e3`
 **Published release commit:** `65c207197cd75ad095a40555f697e06920bafb24`
 
+**Version-specific archival DOI (v1.0.1):** [10.5281/zenodo.24293565](https://doi.org/10.5281/zenodo.24293565).
+
+**Round 2 status (2026-12-08):** Branch `softwarex-round2-corrections` is public. It contains review-specific tests, supplementary evidence and a read-only audit of the subsequently recovered original Learning01 primary runs. This branch is not a new tagged software release; no Round 2-specific DOI is claimed. The original 360-run raw corpus remains local. See [`docs/ROUND2_LEARNING01_RECOVERY.md`](docs/ROUND2_LEARNING01_RECOVERY.md). The `UNRELEASED` and `NO_GO` statements preserved below are **dated prepublication records**, not the current status of the published 2026-11-16 `v1.0.1` release.
+
 ## Software improvements
 
 - Added support for workload input-row counts in the FastAPI upload endpoint.

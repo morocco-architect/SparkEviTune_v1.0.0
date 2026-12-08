@@ -7,6 +7,14 @@
 
 The SoftwareX candidate deliberately separates **observation** from **action**. Java serialization, task-duration skew, or spill can remain visible diagnostic evidence without automatically becoming a tuning recommendation.
 
+## Release and citation
+
+- **Published release:** [SparkEviTune v1.0.1](https://github.com/morocco-architect/SparkEviTune_v1.0.0/releases/tag/v1.0.1), published on 2026-11-16.
+- **Version-specific DOI:** [10.5281/zenodo.24293565](https://doi.org/10.5281/zenodo.24293565).
+- **Citation metadata:** [`CITATION.cff`](CITATION.cff) on this branch records the publication details. The immutable `v1.0.1` tag retains historical prepublication citation text and has **not** been rewritten.
+- **Round 2 evidence:** [Original Learning01 recovery report](docs/ROUND2_LEARNING01_RECOVERY.md) and [supplementary local experiments](reproducibility/learning01-r2/README.md). The Round 2 branch is not a new software release and has no separate DOI.
+- **Availability limitation:** 360 original Learning01 runs were located and audited locally; their primary raw files have **not** been published in this repository. The public read-only audit requires access to the author's local corpus.
+
 ## SoftwareX v1.0.1 scope
 
 - Spark 3.5.7 effective defaults are reconstructed when event logs omit them.
@@ -153,7 +161,7 @@ Use the exact tagged source archive, preserve raw event logs outside the compact
 
 https://github.com/morocco-architect/SparkEviTune_v1.0.0
 
-**Revised-release requirement (not yet authorized):** preserve the existing public `v1.0.0` tag. After final technical and manuscript qualification and explicit approval, select a distinct version identifier, publish the exact qualified revision, and archive that same source. Update `CITATION.cff` and SoftwareX metadata only once an actual release and DOI exist.
+**Future releases after v1.0.1:** preserve the existing public `v1.0.0` and `v1.0.1` tags. After final technical and manuscript qualification and explicit approval, select a new version identifier, publish the exact qualified revision, and archive that same source. Do not attribute Round 2 modifications to the immutable v1.0.1 release.
 
 ## License
 
@@ -161,4 +169,4 @@ MIT. See `LICENSE`.
 
 ## Citation
 
-See `CITATION.cff`. For long-term citation, create a versioned GitHub release and archival DOI from the official repository.
+For SparkEviTune **v1.0.1**, cite [DOI: 10.5281/zenodo.24293565](https://doi.org/10.5281/zenodo.24293565) and the [version-specific GitHub release](https://github.com/morocco-architect/SparkEviTune_v1.0.0/releases/tag/v1.0.1). See [`CITATION.cff`](CITATION.cff) for machine-readable metadata. Cite the exact source revision used; this Round 2 branch has not been assigned a new DOI.
