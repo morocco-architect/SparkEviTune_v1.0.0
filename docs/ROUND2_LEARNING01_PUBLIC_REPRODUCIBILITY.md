@@ -2,11 +2,16 @@
 
 ## Status and scope
 
-This document describes the locally validated publication candidate
+This document describes the publicly deposited evidence dataset
 for the original SparkEviTune Learning01 experiments.
 
-The evidence package has NOT yet been publicly released.
-No permanent dataset URL or dataset DOI is claimed here.
+The Learning01 evidence dataset was published on Zenodo on 2026-12-09.
+Dataset DOI: https://doi.org/10.5281/zenodo.25024699
+Software DOI: https://doi.org/10.5281/zenodo.24293565
+Source snapshot verified: ae7058136b598a09756239db0895e162669fed16
+Publication branch: table3-publication-sync
+
+The published archive is SparkEviTune_Learning01_Public.zip, with 3,808 managed files and SHA-256 integrity verification.
 
 This is distinct from:
 - the immutable SparkEviTune v1.0.1 software release;
@@ -140,17 +145,27 @@ of an otherwise complete publication archive.
   are not independently repeated by these two scripts.
 - Privacy, licensing and final release approval remain pending.
 
-## Publication requirements
+## Publication and verification status
 
-Before changing this document to claim public availability:
+The Learning01 dataset was published on Zenodo on 2026-12-09.
 
-1. Complete privacy and release review.
-2. Publish the exact verified package, preferably as an
-   immutable, versioned dataset deposit.
-3. Verify the downloaded archive independently.
-4. Add its actual permanent URL and checksum.
-5. Record the corresponding Git commit and test evidence.
-6. Update README and source-to-claim documentation.
+- Dataset DOI: https://doi.org/10.5281/zenodo.25024699
+- Published archive: SparkEviTune_Learning01_Public.zip
+- Archive SHA-256:
+  1b9bc3fda2286f8106dc18b4b0aea69f51aad6f450cef0e1bb4d65c083a94262
+- Managed evidence files: 3,808
+- Local package integrity checks: passed
+- Clean-source statistical reproduction: passed
+- Clean-source package integrity verification: passed
+- Public source branch: table3-publication-sync
 
-Do not alter the historical v1.0.1 release to incorporate
-later Round 2 evidence.
+The published dataset is licensed under CC BY 4.0 according
+to its Zenodo record. Automated privacy screening found no
+matches for the targeted patterns, but this does not constitute
+an independent legal or comprehensive privacy certification.
+
+The historical software release v1.0.1 remains unchanged.
+The original Table 3 statistical discrepancy remains unresolved.
+
+External-machine reproduction and a fresh verification of the
+archive downloaded from Zenodo have not yet been documented.
