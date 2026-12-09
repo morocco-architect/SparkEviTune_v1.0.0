@@ -10,6 +10,7 @@ The new output lives outside the repository and is not a replacement for
 historic manifests or a retroactively modified release tag.
 """
 from __future__ import annotations
+
 import argparse
 import hashlib
 import subprocess
@@ -27,7 +28,7 @@ def run(revision: str, output: Path):
         raise SystemExit("Refusing to write inventory inside the checkout; use /tmp")
     commit = git("rev-parse", f"{revision}^{{commit}}").decode().strip()
     paths = [p for p in git("ls-tree", "-r", "--name-only", "-z", commit).split(b"\0") if p]
-    lines = [f"# SHA-256 manifest of committed Git blob contents", f"# Commit: {commit}",
+    lines = ["# SHA-256 manifest of committed Git blob contents", f"# Commit: {commit}",
              "# Not a statement about untracked files or external experimental archives"]
     count = 0
     for raw in sorted(paths):
