@@ -6,7 +6,7 @@
 - Clarify release-candidate status and distinguish historical v1.0.1 citation metadata from the current candidate.
 - Incorporate development-branch documentation and reproducibility clarifications without modifying historical benchmark aggregates.
 - Preserve the unresolved historical Table 3 `p10_java` standard-deviation discrepancy.
-- Release qualification, source archive checksums, publication date, and version-specific DOI remain pending.
+- Technical release qualification completed for commit `0352d98c50d0452451a280d368fa6de21c9dba89` (R3: 72/72 tests under Python 3.12.16 and 3.14.4; wheel and sdist SHA-256 verified). Publication date and version-specific DOI remain pending.
 
 ## Development branch — post-v1.0.1 improvements
 
@@ -17,9 +17,9 @@
 - Historical Table 3 still lacks complete independently reconstructed primary run evidence. No new public release or DOI is claimed.
 
 
-## v1.0.1 - 2026-08-13
+## v1.0.1 — 2026-11-16 (SoftwareX corrective release)
 
-First publication-ready release under the **SparkEviTune** name.
+Published corrective release of **SparkEviTune** on 2026-11-16. Earlier preparation and qualification records retain their historical dates below.
 
 - harmonized software/paper authorship: Moulay Youssef ICHAHANE, Ahmed Dourhri, Mohamed Hanine;
 - renamed distribution, Python package, CLI commands, UI labels, and environment-variable prefix;

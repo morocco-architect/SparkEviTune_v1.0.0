@@ -2,16 +2,19 @@
 # Historical v1.0.0 remains unchanged.
 cff-version: 1.2.0
 message: "If you use SparkEviTune, please cite the software version actually used and the associated publication, if applicable."
-title: "SparkEviTune"
+title: "SparkEviTune: Evidence-Aware Apache Spark Configuration Guidance with Gated Machine Learning"
 type: software
 version: "1.0.2"
 license: MIT
 authors:
-  - family-names: ICHAHANE
+  - family-names: Ichahane
     given-names: Moulay Youssef
     email: ichahane.m@ucd.ac.ma
+    orcid: "https://orcid.org/0000-0001-7382-1019"
   - family-names: Dourhri
     given-names: Ahmed
+    orcid: "https://orcid.org/0000-0001-7246-3707"
   - family-names: Hanine
     given-names: Mohamed
+    orcid: "https://orcid.org/0000-0001-5417-3503"
 repository-code: "https://github.com/morocco-architect/SparkEviTune_v1.0.0"
