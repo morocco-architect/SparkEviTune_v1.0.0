@@ -1,5 +1,13 @@
 # Changelog
 
+## v1.0.2 — Unreleased release candidate
+
+- Prepare software package metadata for version 1.0.2.
+- Clarify release-candidate status and distinguish historical v1.0.1 citation metadata from the current candidate.
+- Incorporate development-branch documentation and reproducibility clarifications without modifying historical benchmark aggregates.
+- Preserve the unresolved historical Table 3 `p10_java` standard-deviation discrepancy.
+- Release qualification, source archive checksums, publication date, and version-specific DOI remain pending.
+
 ## Development branch — post-v1.0.1 improvements
 
 - Extended API, model-registry concurrency and configuration validation checks; these changes are not attributed to the immutable published tags.

@@ -1,9 +1,9 @@
-> **Published release: SparkEviTune v1.0.1 (2026-11-16).** Release commit: `65c207197cd75ad095a40555f697e06920bafb24`. Historical v1.0.0 remains unchanged. Subsequent experimental audits and additional regression tests are maintained on this development branch and are not part of the immutable v1.0.1 tag.
+> **Published release: SparkEviTune v1.0.1 (2026-11-16).** Release commit: `65c207197cd75ad095a40555f697e06920bafb24`. Historical v1.0.0 remains unchanged. This unreleased v1.0.2 candidate includes subsequent development changes and additional regression tests; these are not part of the immutable v1.0.1 tag.
 # SparkEviTune
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-**SparkEviTune v1.0.1** is an evidence-aware Apache Spark configuration advisor built around Spark event logs. It combines a deterministic rules baseline with optional historical ML models, constrained Bayesian search, deterministic validation, grounded explanation, and a human-controlled feedback loop.
+**SparkEviTune v1.0.2 (unreleased candidate)** is an evidence-aware Apache Spark configuration advisor built around Spark event logs. It combines a deterministic rules baseline with optional historical ML models, constrained Bayesian search, deterministic validation, grounded explanation, and a human-controlled feedback loop.
 
 The software deliberately separates **observation** from **action**. Java serialization, task-duration skew, or spill can remain visible diagnostic evidence without automatically becoming a tuning recommendation.
 
@@ -11,8 +11,8 @@ The software deliberately separates **observation** from **action**. Java serial
 
 - **Published release:** [SparkEviTune v1.0.1](https://github.com/morocco-architect/SparkEviTune_v1.0.0/releases/tag/v1.0.1), published on 2026-11-16.
 - **Version-specific DOI:** [10.5281/zenodo.24293565](https://doi.org/10.5281/zenodo.24293565).
-- **Citation metadata:** [`CITATION.cff`](CITATION.cff) on this branch records the publication details. The immutable `v1.0.1` tag retains historical prepublication citation text and has **not** been rewritten.
-- **Additional experimental evidence:** [Original Learning01 recovery report](docs/ROUND2_LEARNING01_RECOVERY.md), [historical Table 3 statistical provenance](docs/ROUND2_TABLE3_STATISTICAL_PROVENANCE.md), and [supplementary local experiments](reproducibility/learning01-r2/README.md). This development branch is not a new software release and has no separate DOI.
+- **Citation metadata:** [`CITATION.cff`](CITATION.cff) on this branch describes the unreleased v1.0.2 candidate. The immutable `v1.0.1` tag retains historical prepublication citation text and has **not** been rewritten.
+- **Additional experimental evidence:** [Original Learning01 recovery report](docs/ROUND2_LEARNING01_RECOVERY.md), [historical Table 3 statistical provenance](docs/ROUND2_TABLE3_STATISTICAL_PROVENANCE.md), and [supplementary local experiments](reproducibility/learning01-r2/README.md). This release-candidate branch is not yet a published software release and has no assigned version-specific DOI.
 - **Original Learning01 reproducibility:** The 270 training and 90 comparative runs were audited locally, and a separate public evidence dataset is available on Zenodo ([DOI: 10.5281/zenodo.25024699](https://doi.org/10.5281/zenodo.25024699)). See [the public reproducibility protocol](docs/ROUND2_LEARNING01_PUBLIC_REPRODUCIBILITY.md). The primary run files are not bundled in this Git repository. The historical audit alone does not establish prospective decision registration, absence of leakage, or generalizability.
 
 ## Software capabilities and scope
@@ -169,4 +169,4 @@ MIT. See `LICENSE`.
 
 ## Citation
 
-For SparkEviTune **v1.0.1**, cite [DOI: 10.5281/zenodo.24293565](https://doi.org/10.5281/zenodo.24293565) and the [version-specific GitHub release](https://github.com/morocco-architect/SparkEviTune_v1.0.0/releases/tag/v1.0.1). See [`CITATION.cff`](CITATION.cff) for machine-readable metadata. Cite the exact source revision used; this development branch has not been assigned a new DOI.
+For SparkEviTune **v1.0.1**, cite [DOI: 10.5281/zenodo.24293565](https://doi.org/10.5281/zenodo.24293565) and the [version-specific GitHub release](https://github.com/morocco-architect/SparkEviTune_v1.0.0/releases/tag/v1.0.1). For the historical v1.0.1 citation metadata, consult the published release record. The current [`CITATION.cff`](CITATION.cff) describes the unreleased v1.0.2 candidate, which has no assigned DOI. Cite the exact software revision used.
