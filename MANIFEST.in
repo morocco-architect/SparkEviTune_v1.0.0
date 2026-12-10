@@ -3,3 +3,5 @@ include CHANGELOG.md
 include SOFTWAREX_RELEASE_NOTES.md
 include docs/ROUND2_TABLE3_STATISTICAL_PROVENANCE.md
 include docs/ROUND2_LEARNING01_PUBLIC_REPRODUCIBILITY.md
+include docs/ROUND2_LEARNING01_RECOVERY.md
+include reproducibility/learning01-r2/README.md
