@@ -1,6 +1,6 @@
 # SoftwareX evaluation snapshot - 2026-08-13
 
-This file records the empirical scope used by the SoftwareX manuscript shipped with v1.0.0.
+This file records the empirical scope used by the SoftwareX evaluation shipped with v1.0.0.
 
 ## Execution environment
 

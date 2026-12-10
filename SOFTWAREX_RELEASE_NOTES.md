@@ -10,6 +10,8 @@
 
 **Development-branch evidence (2026-12-08):** The public `softwarex-round2-corrections` branch contains additional software regression tests, supplementary Spark evidence, and a read-only integrity audit of 270 training plus 90 comparative original Learning01 executions. The complete primary Learning01 corpus remains local and is not distributed here. This branch has no additional release tag or DOI. See [`docs/ROUND2_LEARNING01_RECOVERY.md`](docs/ROUND2_LEARNING01_RECOVERY.md).
 
+**Subsequent evidence publication (2026-12-09):** The original Learning01 evidence dataset was subsequently published separately on Zenodo ([DOI: 10.5281/zenodo.25024699](https://doi.org/10.5281/zenodo.25024699)). Its public verification procedure is documented in [`docs/ROUND2_LEARNING01_PUBLIC_REPRODUCIBILITY.md`](docs/ROUND2_LEARNING01_PUBLIC_REPRODUCIBILITY.md). The original primary run files remain outside this Git repository. This publication does not constitute a new SparkEviTune software release or resolve the separate Table 3 statistical-provenance discrepancy.
+
 ## Software improvements
 
 - Added support for workload input-row counts in the FastAPI upload endpoint.

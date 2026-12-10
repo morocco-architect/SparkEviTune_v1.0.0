@@ -154,7 +154,7 @@ def audit(root):
 
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--root",type=Path,required=True,help="Local historical SparkEviTune_review_2 directory")
+    parser.add_argument("--root",type=Path,required=True,help="Local historical archive directory")
     args=parser.parse_args()
     report=audit(args.root.resolve())
     print(json.dumps(report,ensure_ascii=False,indent=2))

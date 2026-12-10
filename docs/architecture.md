@@ -44,7 +44,7 @@ sequenceDiagram
 
 The default estimators operate on tabular run-level features. They do not yet model raw task sequences or Spark DAG topology. LSTM, Transformer or graph-neural-network components should only be added after a sufficiently large and diverse corpus is available.
 
-## Submission-critical alpha.2 changes
+## alpha.2 changes
 
 ### Exact shuffle sizing policy
 

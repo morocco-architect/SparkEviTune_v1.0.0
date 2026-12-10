@@ -1,6 +1,10 @@
 # Original Learning01 — scenario-level comparison and configuration audit
 
-**Provenance:** retrospective summaries from the locally held original Learning01 archive. The primary 90-run command/metrics/event-log files are not present in this public development repository. The script `scripts/build_learning01_scenario_matrix.py` regenerates a scenario-level CSV from the original archive, but its execution has not been independently repeated inside this repository without the private inputs.
+## Public evidence update — 2026-12-09
+
+The original Learning01 evidence dataset was subsequently published separately on Zenodo (DOI: https://doi.org/10.5281/zenodo.25024699). See [the public reproducibility protocol](ROUND2_LEARNING01_PUBLIC_REPRODUCIBILITY.md) for archive verification and comparative-statistics reproduction. The local archive paths and historical configuration checks described below remain records of the earlier audit; they do not imply that all verification steps were independently repeated from the public package.
+
+**Provenance:** retrospective summaries from the locally held original Learning01 archive. The primary 90-run command/metrics/event-log files are not present in this public development repository. The script `scripts/build_learning01_scenario_matrix.py` regenerates a scenario-level CSV from the original archive, but this particular historical matrix-building procedure has not been independently repeated from the separately published evidence package as part of the documented local audit.
 
 ## Aggregate comparative record
 

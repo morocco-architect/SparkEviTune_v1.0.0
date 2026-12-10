@@ -1,6 +1,6 @@
-"""Round 2 supplement: scenario diversity, held-out isolation, group split.
+"""Training provenance: scenario diversity, held-out isolation, group split.
 These are isolated functional checks on source v1.0.1, not validation of
-unavailable Learning01 training data or Spark performance results.
+Learning01 training data or Spark performance results.
 """
 import pandas as pd
 

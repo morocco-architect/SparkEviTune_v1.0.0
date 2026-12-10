@@ -3,7 +3,7 @@
 
 Usage:
     python3 scripts/audit_learning01_plan_consistency.py \\
-        --root /path/to/SparkEviTune_review_2
+        --root /path/to/historical-workspace
 
 Primary archives are not included in this Git repository. Local historical
 hashes and recorded metadata cannot independently attest event chronology.
@@ -155,7 +155,7 @@ def audit(root: Path) -> dict:
 
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--root", type=Path, required=True, help="Historical SparkEviTune_review_2 archive root")
+    parser.add_argument("--root", type=Path, required=True, help="Root directory of the historical local archive")
     args = parser.parse_args()
     try:
         report = audit(args.root.expanduser().resolve())

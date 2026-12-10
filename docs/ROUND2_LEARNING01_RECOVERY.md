@@ -1,8 +1,29 @@
 # Original Learning01 experimental archive — source provenance and integrity
 
+## Public evidence deposit — 2026-12-09
+
+Following the local recovery audit performed on December 8, 2026,
+a separate public evidence dataset for the original Learning01
+campaign was published on December 9, 2026:
+
+- Dataset DOI: https://doi.org/10.5281/zenodo.25024699
+- Public verification protocol:
+  [ROUND2_LEARNING01_PUBLIC_REPRODUCIBILITY.md](ROUND2_LEARNING01_PUBLIC_REPRODUCIBILITY.md)
+- Experimental scope: 270 training runs and 90 comparative runs.
+
+The primary files are distributed separately from this Git
+repository. The historical local audit and the public verification
+procedure are distinct evidence records.
+
+Public availability does not independently establish prospective
+decision registration, absence of data leakage, infrastructure
+independence, or model generalizability. The historical Table 3
+statistical discrepancy concerns a separate evaluation dataset
+and remains unresolved.
+
 ## Scope and provenance
 
-The original Learning01 archive was located in a historical Windows working directory, `C:\SparkEviTune_review_2`. Read-only integrity checks were completed on December 8, 2026. This record does **not** assert that the archived primary materials are currently published or downloadable from GitHub/Zenodo.
+The original Learning01 archive was located in a historical Windows working directory, `C:\SparkEviTune_review_2`. Read-only integrity checks were completed on December 8, 2026. At the time of this December 8 audit, public availability of the primary materials had not yet been established. The subsequent December 9 evidence deposit is documented above.
 
 - Training: 270 real Spark runs; 30 scenario identifiers; 21 model features; 270 saved out-of-fold Extra Trees predictions over five 54-observation folds.
 - Comparative evaluation: 90 runs; ten distinct scenario identifiers; three strategies per scenario (`defaults_aqe`, `static`, `policy`), each repeated three times; 30 comparison predictions.

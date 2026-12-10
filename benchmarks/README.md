@@ -1,6 +1,6 @@
 # Real repeated-execution benchmark
 
-This directory is a **benchmark harness**, not a source of published results. The paper's ML and optimization findings must be generated from real Spark runs before submission.
+This directory is a **benchmark harness**, not a source of published results. ML and optimization findings must be generated from real Spark runs.
 
 ## Required design
 
@@ -25,6 +25,6 @@ python scripts/summarize_real_benchmark.py --input benchmarks/results/benchmark_
 
 The runner never fabricates metrics. Each workload command must write a `metrics.json` file containing at least `duration_s`, `memory_spill_gib`, `shuffle_write_gib`, `gc_ratio`, `oom`, and `cost`.
 
-## Publication gate
+## Evidence requirements
 
-Do not replace the manuscript's `TBD` evaluation panels until the CSV is generated from completed real runs and independently checked against archived Spark event logs.
+Summary tables should be generated from completed real runs and checked against archived Spark event logs.

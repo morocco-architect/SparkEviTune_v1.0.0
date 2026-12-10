@@ -7,7 +7,7 @@
 | Population | Experimental record | Availability |
 | --- | --- | --- |
 | Historical publication / v1.0.1 | Code, historical benchmark aggregates, tests | Published tag; Table 3 `p10_java` variance disagreement remains unresolved |
-| Original Learning01 | 270 training runs on 30 scenario IDs; 90 comparative runs on 10 other IDs | Detailed public audit method, original raw 360-run corpus still local |
+| Original Learning01 | 270 training runs on 30 scenario IDs; 90 comparative runs on 10 other IDs | Original 270-training/90-comparative-run evidence published separately on Zenodo (DOI: 10.5281/zenodo.25024699); public verification protocol in docs/ROUND2_LEARNING01_PUBLIC_REPRODUCIBILITY.md; primary files not bundled in GitHub |
 | Learning01-R2 | 120 development runs on 20 scenario groups; 24 held-out-scale evaluations on four groups | Only the three smaller supplementary rules/pilot archives are currently documented as published in `reproducibility/learning01-r2/` |
 
 ## Historical Learning01-R2 model and protocols

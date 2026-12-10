@@ -13,7 +13,7 @@ The software deliberately separates **observation** from **action**. Java serial
 - **Version-specific DOI:** [10.5281/zenodo.24293565](https://doi.org/10.5281/zenodo.24293565).
 - **Citation metadata:** [`CITATION.cff`](CITATION.cff) on this branch records the publication details. The immutable `v1.0.1` tag retains historical prepublication citation text and has **not** been rewritten.
 - **Additional experimental evidence:** [Original Learning01 recovery report](docs/ROUND2_LEARNING01_RECOVERY.md), [historical Table 3 statistical provenance](docs/ROUND2_TABLE3_STATISTICAL_PROVENANCE.md), and [supplementary local experiments](reproducibility/learning01-r2/README.md). This development branch is not a new software release and has no separate DOI.
-- **Availability limitation:** 360 original Learning01 runs were located and audited locally; their primary raw files have **not** been published in this repository. The public read-only audit requires access to the author's local corpus.
+- **Original Learning01 reproducibility:** The 270 training and 90 comparative runs were audited locally, and a separate public evidence dataset is available on Zenodo ([DOI: 10.5281/zenodo.25024699](https://doi.org/10.5281/zenodo.25024699)). See [the public reproducibility protocol](docs/ROUND2_LEARNING01_PUBLIC_REPRODUCIBILITY.md). The primary run files are not bundled in this Git repository. The historical audit alone does not establish prospective decision registration, absence of leakage, or generalizability.
 
 ## Software capabilities and scope
 

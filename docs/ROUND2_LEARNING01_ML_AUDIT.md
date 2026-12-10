@@ -1,6 +1,12 @@
 # Original Learning01 — machine-learning evidence and limitations
 
-**Status of evidence:** retrospective audit of the historical, locally held Learning01 archive. This report does not assert that the original run-level training records, trained model, or validation outputs have been publicly deposited. It is **not** the separate Learning01-R2 campaign.
+## Public evidence update — 2026-12-09
+
+The original Learning01 evidence dataset was subsequently published separately on Zenodo (DOI: https://doi.org/10.5281/zenodo.25024699). See [the public reproducibility protocol](ROUND2_LEARNING01_PUBLIC_REPRODUCIBILITY.md).
+
+The public package includes run-level experimental evidence and a SHA-256 verification procedure. Availability of the specific historical final Joblib model and every auxiliary training artifact must be checked against the published file inventory separately. Public availability alone does not establish independent retraining, absence of leakage, or predictive generalizability.
+
+**Status of evidence:** retrospective audit of the historical, locally held Learning01 archive. At the time of the original local audit, public deposition of the run-level training records, trained model, and validation outputs had not been established. The subsequent public evidence deposit is documented above; availability of the exact trained model and auxiliary artifacts requires separate inventory checks. It is **not** the separate Learning01-R2 campaign.
 
 ## Corpus, objective, features, and split
 
