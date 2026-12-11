@@ -1,13 +1,21 @@
 # SparkEviTune
 
-**Published release: v1.0.1 (2026-11-16).**
+**Published software releases:** [v1.0.2 (2026-12-10)](https://github.com/morocco-architect/SparkEviTune_v1.0.0/releases/tag/v1.0.2), DOI: [10.5281/zenodo.25030486](https://doi.org/10.5281/zenodo.25030486); earlier [v1.0.1 (2026-11-16)](https://github.com/morocco-architect/SparkEviTune_v1.0.0/releases/tag/v1.0.1), DOI: [10.5281/zenodo.24293565](https://doi.org/10.5281/zenodo.24293565).**
 
 SparkEviTune is an evidence-aware, human-controlled software framework for Apache Spark configuration guidance. It combines deterministic configuration rules, event-log analysis, optional machine-learning components subject to data-readiness gates, constrained optimization, and optional explanations.
 
-This corrective release passed 61 automated tests under Windows Python 3.12 and Python 3.14. These tests do **not** establish general multi-worker deployment correctness or unrestricted concurrency safety. Historical Spark benchmarks remain associated with their original implementations and environments. The publication ML gate is closed (16 distinct scenarios against 20 required); no general predictive accuracy or universal speedup is claimed. AQE-01 and Lot C are not validated. Suggested configurations are not automatically applied.
+The historical v1.0.1 corrective release passed 61 automated tests under Windows Python 3.12 and Python 3.14. These tests do **not** establish general multi-worker deployment correctness or unrestricted concurrency safety. Historical Spark benchmarks remain associated with their original implementations and environments. The publication ML gate is closed (16 distinct scenarios against 20 required); no general predictive accuracy or universal speedup is claimed. AQE-01 and Lot C are not validated. Suggested configurations are not automatically applied.
 
 - [GitHub release v1.0.1](https://github.com/morocco-architect/SparkEviTune_v1.0.0/releases/tag/v1.0.1)
 - [Zenodo record](https://zenodo.org/records/24293565)
+
+## Version-specific publication documentation
+
+SparkEviTune **v1.0.2** was published as a distinct GitHub release on **10 December 2026** (source commit `db8962387a53b93ba06b9db6434115adbae0c141`; version DOI `10.5281/zenodo.25030486`). The release reports 72 passing automated tests under each of Python 3.12.16 and 3.14.4, alongside package and source-integrity checks. Those checks do not retroactively validate the earlier v1.0.1 source or historical Spark runs.
+
+**Source-snapshot distinction:** the `main` branch carries a v1.0.1-oriented documentation history and is **not** a substitute for the versioned v1.0.2 release archive. The v1.0.2 tag retains prepublication wording (such as "unreleased candidate") in its packaged README and citation-file header. This describes the artifact-preparation stage, **not** the publication status of the GitHub release. The tagged v1.0.2 `CITATION.cff` contains the corrected title and author ORCIDs but not the post-release DOI/date; cite the version DOI above and consult the release record. Historical tags are not rewritten.
+
+The original Learning01 experimental dataset is **separate** (DOI: [10.5281/zenodo.25024699](https://doi.org/10.5281/zenodo.25024699)). Incomplete historical Table 3 provenance remains a distinct limitation.
 
 ## Evidence-aware configuration behavior
 
@@ -23,7 +31,7 @@ This corrective release passed 61 automated tests under Windows Python 3.12 and 
 - ML training excludes held-out rows and requires a minimum number of **distinct scenarios**, not merely repeated rows;
 - no configuration is auto-applied.
 
-The current package test suite contains **61 passing tests**. See `TEST_REPORT.md` and `docs/softwarex_evaluation.md`.
+The historical v1.0.1 release qualification recorded **61 passing tests**. See `TEST_REPORT.md` and `docs/softwarex_evaluation.md`.
 
 ## Architecture
 
@@ -161,4 +169,4 @@ MIT. See LICENSE.
 
 ## Citation
 
-See CITATION.cff and the Zenodo v1.0.1 record: https://zenodo.org/records/24293565
+Cite the **exact released software version** used: [v1.0.1 (DOI: 10.5281/zenodo.24293565)](https://doi.org/10.5281/zenodo.24293565) or [v1.0.2 (DOI: 10.5281/zenodo.25030486)](https://doi.org/10.5281/zenodo.25030486). The default-branch [CITATION.cff](CITATION.cff) describes v1.0.1 and is intentionally not relabeled as v1.0.2; use the v1.0.2 tag and archival DOI to cite that release.

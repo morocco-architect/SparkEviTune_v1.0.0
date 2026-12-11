@@ -1,5 +1,7 @@
+# Main-branch citation metadata describes v1.0.1; see README.md for separately archived v1.0.2.
+# This documentation update does not modify either historical release tag or its source archive.
 cff-version: 1.2.0
-message: "If you use SparkEviTune, please cite the software version actually used and the associated publication, if applicable."
+message: "Cite the software version actually used: this main-branch record describes v1.0.1 (DOI: 10.5281/zenodo.24293565); the separately archived v1.0.2 release has DOI: 10.5281/zenodo.25030486. Consult the corresponding tagged release."
 title: "SparkEviTune: Evidence-Aware Apache Spark Configuration Guidance with Gated Machine Learning"
 type: software
 version: "1.0.1"
